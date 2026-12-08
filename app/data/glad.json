@@ -1,15 +1,15 @@
 {
-"updated": "2026-12-07T16:32:07Z",
+"updated": "2026-12-08T16:06:56Z",
 "window_days": 90,
 "source": "GLAD-L (UMD) Landsat alerts",
 "extent": "Oro Province",
 "status": "ok",
-"_conf26_hist": "{'conf26': {'0': 667243.2705882345, '2': 2249.3176470588232, '3': 2593.5607843137254}}",
-"data_latest": "2026-11-28",
+"_conf26_hist": "{'conf26': {'0': 667137.2705882345, '2': 2251.3176470588232, '3': 2697.560784313725}}",
+"data_latest": "2026-12-05",
 "years": [
 2026
 ],
-"_confirmed_px": 70345,
-"events_gt2ha": 443,
-"area_ha": 6207.2
+"_confirmed_px": 76141,
+"events_gt2ha": 448,
+"area_ha": 6718.5
 }
