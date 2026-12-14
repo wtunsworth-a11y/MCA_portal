@@ -1,1 +1,1 @@
-{"type": "FeatureCollection", "updated": "2026-12-14T02:52:23Z", "area": "146.6,-10.1,149.8,-7.8", "extent": "Oro Province", "days": "5", "sources": {"VIIRS_SNPP_NRT": "0 in Oro (of 0)", "VIIRS_NOAA20_NRT": "0 in Oro (of 7)", "MODIS_NRT": "0 in Oro (of 0)"}, "features": []}
+{"type": "FeatureCollection", "updated": "2026-12-14T23:50:50Z", "area": "146.6,-10.1,149.8,-7.8", "extent": "Oro Province", "days": "5", "sources": {"VIIRS_SNPP_NRT": "0 in Oro (of 0)", "VIIRS_NOAA20_NRT": "0 in Oro (of 13)", "MODIS_NRT": "0 in Oro (of 0)"}, "features": []}
