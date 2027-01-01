@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T12:49:00Z",
+"updated": "2027-01-01T13:19:35Z",
 "project": "orodataportal",
 "bbox": [
 146.8,
@@ -29,9 +29,6 @@
 "radd_recent": {
 "png": "data/gee_radd_recent.png"
 },
-"glad_recent": {
-"png": "data/gee_glad_recent.png"
-},
 "worldclim_precip": {
 "png": "data/gee_worldclim_precip.png"
 },
@@ -43,7 +40,7 @@
 }
 },
 "status": {
-"_forty_hist": "{'classification': {'1': 3501458.7568627484, '2': 737424.8549019608, '4': 29, '5': 41442.470588235294, '6': 647804.7019607846}}",
+"_forty_hist": "{'classification': {'1': 3501458.7568627484, '2': 737424.8549019608, '4': 29, '5': 41442.470588235294, '6': 647804.7019607845}}",
 "treecover2000": "ok",
 "defor_year": "ok",
 "defor_post2020": "ok",
@@ -51,7 +48,7 @@
 "tmf_defor": "ok",
 "forty": "ok",
 "radd_recent": "ok",
-"glad_recent": "ok",
+"glad_recent": "error: ImageCollection.mosaic: Error in map(ID=01_01_ASIA):\nImage.select: Band pattern 'conf27' did not match any bands. Available bands: [conf25, alertDate25, conf26, alertDate26, obsCount, obsDate, swir1, ",
 "worldclim_precip": "ok",
 "landcover": "ok",
 "canopy": "ok"

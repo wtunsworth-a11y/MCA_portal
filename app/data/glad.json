@@ -1,13 +1,12 @@
 {
-"updated": "2026-12-31T12:49:00Z",
+"updated": "2027-01-01T13:19:35Z",
 "window_days": 90,
 "source": "GLAD-L (UMD) Landsat alerts",
 "extent": "Oro Province",
-"status": "error: Computation timed out.",
+"status": "error: ImageCollection.mosaic: Error in map(ID=01_01_ASIA):\nImage.select: Band pattern 'alertDate27' did not match any bands. Available bands: [conf25, alertDate25, conf26, alertDate26, obsCount, obsDate, sw",
 "_conf26_hist": "{'conf26': {'0': 666641.6078431365, '2': 2170.9803921568628, '3': 3273.5607843137245}}",
-"data_latest": "2026-12-15",
+"data_latest": null,
 "years": [
-2026
-],
-"_confirmed_px": 81721
+2027
+]
 }
