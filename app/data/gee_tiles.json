@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T13:19:35Z",
+"updated": "2027-01-02T11:52:10Z",
 "project": "orodataportal",
 "bbox": [
 146.8,
@@ -48,7 +48,7 @@
 "tmf_defor": "ok",
 "forty": "ok",
 "radd_recent": "ok",
-"glad_recent": "error: ImageCollection.mosaic: Error in map(ID=01_01_ASIA):\nImage.select: Band pattern 'conf27' did not match any bands. Available bands: [conf25, alertDate25, conf26, alertDate26, obsCount, obsDate, swir1, ",
+"glad_recent": "error: ImageCollection.mosaic: Error in map(ID=01_01_ASIA):\nImage.select: Band pattern 'alertDate27' did not match any bands. Available bands: [conf25, alertDate25, conf26, alertDate26, obsCount, obsDate, sw",
 "worldclim_precip": "ok",
 "landcover": "ok",
 "canopy": "ok"
